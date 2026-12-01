@@ -1,0 +1,32 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Tooling & test caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Generated synthetic PKI artifacts & key material (never commit certs/keys)
+artifacts/
+*.pem
+*.der
+*.key
+*.crl
+*.p12
+*.pfx
+
+# Local environment & OS files
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
